@@ -1,0 +1,3 @@
+#here we add requirements for our streamlit app
+streamlit
+pandas
